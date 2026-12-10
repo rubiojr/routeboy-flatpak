@@ -10,8 +10,9 @@ command: routeboy
 finish-args:
   - --share=ipc
   - --share=network
+  # Fade runs natively on Wayland; X11 only outside a Wayland session.
   - --socket=wayland
-  - --socket=x11
+  - --socket=fallback-x11
   - --device=dri
   - --filesystem=~/Tracks:ro
 

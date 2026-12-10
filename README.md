@@ -1,8 +1,8 @@
 # Routeboy Flatpak
 
 Flatpak packaging for [Routeboy](https://github.com/rubiojr/routeboy).
-Uses the Freedesktop 25.08 runtime and Go SDK extension, with native Wayland
-and X11 support.
+Uses the Freedesktop 25.08 runtime and Go SDK extension. Runs natively on
+Wayland, and on X11 outside a Wayland session.
 
 ## Build and install
 
