@@ -41,3 +41,8 @@ flatpak run co.rbel.routeboy -tracks "$HOME/Downloads/gpx"
 ```
 
 Preferences and cached maps live under `~/.var/app/co.rbel.routeboy/`.
+
+## Exports
+
+Export as GPX saves a list of bookmarks in your Downloads folder, the only one
+of your folders Routeboy can write to.
